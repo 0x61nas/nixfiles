@@ -1,6 +1,8 @@
 { config
 , lib
 , pkgs
+, pkgs-unstable
+, nur
 , ...
 }:
 {
@@ -90,6 +92,7 @@
   # Multi-Scrobbler a playing tracker
   multi-scrobbler = {
     enable = true;
+    package = nur.packages.${pkgs-unstable.stdenv.hostPlatform.system}.multi-scrobbler;
     port = 9078;
     timeZone = "Africa/Cairo";
     baseUrl = "http://kurisu:9078";
