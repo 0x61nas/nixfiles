@@ -1,6 +1,5 @@
 {
-  description = "OS";
-
+  description = "The Top level system configurations for Anas Elgarhy";
   inputs = {
     nixpkgs.url = "nixpkgs/nixos-26.05";
     nixpkgs-unstable.url = "nixpkgs/nixos-unstable";
@@ -38,7 +37,6 @@
       url = "github:archy-linux/archy-dwm";
       inputs.nixpkgs.follows = "nixpkgs";
     };
-
     nix-jetbrains-plugins = {
       url = "github:nix-community/nix-jetbrains-plugins";
       inputs.nixpkgs.follows = "nixpkgs";
@@ -57,9 +55,6 @@
       url = "github:yunfachi/nixowos";
       inputs.nixpkgs.follows = "nixpkgs";
     };
-
-    # flake-parts.url = "github:hercules-ci/flake-parts";
-    # utils.url = "github:numtide/flake-utils";
   };
 
   outputs =
