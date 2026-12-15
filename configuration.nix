@@ -91,6 +91,7 @@
       usbutils
       jq
       pv #  Pipe Viewer
+      sysstat # for iostat cifsiostat mpstat pidstat sadf sar tapestat to debug the performance issues
 
       keepassxc
       unzip
