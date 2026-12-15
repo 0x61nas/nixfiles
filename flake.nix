@@ -221,7 +221,7 @@
           default = pkgs.mkShell {
             name = "nix-config";
 
-            nativeBuildInputs = with pkgs; [
+            nativeBuildInputs = with pkgs-unstable; [
               # Nix
               # agenix
               nix-melt
@@ -247,9 +247,11 @@
 
               # Misc
               jq
+              onefetch
             ];
             shellHook = ''
               ${pkgs.git}/bin/git status .
+              onefetch
             '';
           };
         }
