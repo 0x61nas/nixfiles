@@ -42,6 +42,12 @@
   virtualisation.docker.enable = true;
   programs.virt-manager.enable = true;
 
+  # nixpkgs' libvirtd module wires cloud-hypervisor into virtchd; we don't use it.
+  systemd.services.virtchd = {
+    enable = false;
+    path = pkgs.lib.mkForce [ ];
+  };
+
   users.mutableUsers = false;
 
   users.users.anas = {
@@ -118,7 +124,7 @@
     ++ (with pkgs-unstable; [
       neovim
       qbittorrent
-      nvtopPackages.full
+      nvtop
       btop
       fastfetch
     ]);

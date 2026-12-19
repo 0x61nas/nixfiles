@@ -1,6 +1,6 @@
 { nix-jetbrains-plugins, pkgs, ... }: {
   home.packages = [
-    (nix-jetbrains-plugins.lib.buildIdeWithPlugins pkgs "idea" [
+    (nix-jetbrains-plugins.lib.buildIdeWithPlugins pkgs pkgs.jetbrains.idea [
       "com.intellij.plugins.watcher" # File Watchers
       "com.github.lonre.gruvbox-intellij-theme"
       # "zielu.gittoolbox" # Git Tool Box
