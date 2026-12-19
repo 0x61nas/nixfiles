@@ -118,7 +118,7 @@
     ++ (with pkgs-unstable; [
       neovim
       qbittorrent
-      nvtopPackages.full
+      nvtop
       btop
       fastfetch
     ]);

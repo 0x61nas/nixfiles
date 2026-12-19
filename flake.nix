@@ -75,6 +75,9 @@
         inherit system;
         config = {
           allowUnfree = true;
+          permittedInsecurePackages = [
+            "cloud-hypervisor-53.1"
+          ];
         };
         overlays = [
           (import ./overlays/systemd)
@@ -84,6 +87,9 @@
         inherit system;
         config = {
           allowUnfree = true;
+          permittedInsecurePackages = [
+            "cloud-hypervisor-53.1"
+          ];
         };
       };
       # pkgs-7d69e = import nixpkgs-7d69e { inherit system; config = { allowUnfree = true; }; };
@@ -104,6 +110,9 @@
               inherit system;
               config = {
                 allowUnfree = true;
+                permittedInsecurePackages = [
+                  "cloud-hypervisor-53.1"
+                ];
               };
             };
           }
