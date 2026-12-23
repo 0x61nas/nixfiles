@@ -6,6 +6,7 @@
     ../virtualization
     ../social
     ../media
+    ../lutris.nix
   ];
   home.username = "anas";
   home.homeDirectory = "/home/anas";
@@ -24,7 +25,6 @@
     pavucontrol
     jellycli
     playerctl
-    heroic
     #protonup-qt
     wine64Packages.stagingFull
     inlyne
