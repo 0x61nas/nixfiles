@@ -27,5 +27,8 @@
 
     # Default Wine version
     defaultWinePackage = pkgs.wineWow64Packages.full;
+
+    # Preserve existing runner settings
+    runners.wine.settings.system.mangohud = true;
   };
 }
