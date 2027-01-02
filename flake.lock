@@ -348,11 +348,11 @@
         ]
       },
       "locked": {
-        "lastModified": 1797165130,
-        "narHash": "sha256-j5RzaUkp9w8CRl3pdPDAf0FH5irD39oBWUZhSxq2lUY=",
+        "lastModified": 1798374731,
+        "narHash": "sha256-zQ+D0lPKNHKThvJSANrw2OJeMd9GvfliDFb9oHLZRxY=",
         "owner": "Mic92",
         "repo": "nix-fast-build",
-        "rev": "3a7c919a5b51a119f00d0daea08468803e2a6526",
+        "rev": "2b7deb64eae05b82148a2a68b5d97a8f59ba3e65",
         "type": "github"
       },
       "original": {
