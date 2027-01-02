@@ -259,11 +259,11 @@
     "jellyfin-ultrachromic-src": {
       "flake": false,
       "locked": {
-        "lastModified": 1796748330,
-        "narHash": "sha256-3uzaMyvsQyqwwn6n09pe3AyyOW/TMAueO4dMwRxXIn0=",
+        "lastModified": 1798478791,
+        "narHash": "sha256-989Yx2eTyWLdQFJlKFdU0p237w5r5BwMf+nZG34+PZk=",
         "owner": "CTalvio",
         "repo": "Ultrachromic",
-        "rev": "ccbd43f3f0f107b8a4967e0a684553cfe60eed8f",
+        "rev": "6dfe4a2f3fbfc36ee06ad9ce7600272ee99e3ae4",
         "type": "github"
       },
       "original": {
