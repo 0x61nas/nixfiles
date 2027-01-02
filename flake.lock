@@ -411,11 +411,11 @@
         ]
       },
       "locked": {
-        "lastModified": 1797669279,
-        "narHash": "sha256-SNC/EQEOoc4WZL8T+H1Gam3t5uKOcoFQZtNUN6p5hNQ=",
+        "lastModified": 1798569959,
+        "narHash": "sha256-DnrDtgL9a40dYKBa7FRkDVrDot2m3RK5g6WfBqEPijc=",
         "owner": "unnamed-systems",
         "repo": "nix-secrets",
-        "rev": "7f59b79da8cba39b8b61d0e96d222ad1d721924d",
+        "rev": "066b63f92e22c0029d4ce5c4215fb8036cd691a2",
         "type": "github"
       },
       "original": {
