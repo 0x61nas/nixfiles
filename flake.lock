@@ -391,11 +391,11 @@
         "systems": "systems_5"
       },
       "locked": {
-        "lastModified": 1797692131,
-        "narHash": "sha256-JEUBqpvqCIpNTroYmCeQAN5Xgi8dRi4DkkTx6P0TBQ4=",
+        "lastModified": 1798278622,
+        "narHash": "sha256-TGsoaixJCfvu1j3JmEXivuf4F1MU+N8yyBQiQKi9d+Y=",
         "owner": "nix-community",
         "repo": "nix-jetbrains-plugins",
-        "rev": "c3fe42b7cb37fd48e9287d6e488531433982a9d6",
+        "rev": "d001e4f927a467c4d7ff896d60a40ff21e2ed79f",
         "type": "github"
       },
       "original": {
